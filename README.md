@@ -1,4 +1,5 @@
 # `domain-lookup-mcp`
+[![Trust Score](https://archestra.ai/mcp-catalog/api/badge/quality/dotemacs/domain-lookup-mcp)](https://archestra.ai/mcp-catalog/dotemacs__domain-lookup-mcp)
 
 MCP server to look up domain names via rdap(1) and then whois(1).
 
